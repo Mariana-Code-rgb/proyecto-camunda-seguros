@@ -1,0 +1,31 @@
+<form role="form" name="camundaForm">
+
+    <div>
+        <h3>Registrar Reclamación (prueba mínima)</h3>
+
+        <div>
+            <label>Número de póliza</label>
+            <input cam-variable-name="numeroPoliza"
+                   cam-variable-type="String"
+                   required>
+        </div>
+
+        <div>
+            <label>Nombre del asegurado</label>
+            <input cam-variable-name="nombreAsegurado"
+                   cam-variable-type="String"
+                   required>
+        </div>
+
+        <div>
+            <label>Monto reclamado ($)</label>
+            <input type="number"
+                   min="0"
+                   step="0.01"
+                   cam-variable-name="montoReclamado"
+                   cam-variable-type="Double"
+                   required>
+        </div>
+    </div>
+
+</form>
